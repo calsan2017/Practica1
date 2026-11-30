@@ -1,0 +1,11 @@
+Laboral\modelo\Nomina.class
+Laboral\config\WebInitializer.class
+Laboral\controlador\ControladorSpring.class
+Laboral\dao\EmpleadoDAO.class
+Laboral\excepciones\DatosNoCorrectosException.class
+Laboral\dao\EmpleadoDAO$NominaDatos.class
+Laboral\util\Conexion.class
+Laboral\config\WebConfig.class
+Laboral\modelo\EmpleadoWeb.class
+Laboral\dao\EmpleadoDAOFactory.class
+Laboral\modelo\Persona.class
